@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - InformatikaKu</title>
+    <link rel="stylesheet" href="../css/auth.css" />
+  </head>
+  <body>
+    <div class="page-transition" id="pageTransition"></div>
+    <div class="auth-layout">
+      <aside class="auth-side">
+        <div class="brand-box">
+          <h1>InformatikaKu</h1>
+          <p>Masuk ke akunmu untuk melanjutkan belajar informatika.</p>
+          <a href="../index.html" class="side-link link-animate"
+            >Kembali ke Beranda</a
+          >
+        </div>
+      </aside>
+      <main class="auth-main">
+        <div class="auth-card fade-up">
+          <h2>Login</h2>
+          <p>Silakan login menggunakan akun yang sudah didaftarkan.</p>
+          <form id="loginForm">
+            <label for="loginEmail">Email</label
+            ><input
+              type="email"
+              id="loginEmail"
+              placeholder="Masukkan email"
+              required
+            /><label for="loginPassword">Password</label
+            ><input
+              type="password"
+              id="loginPassword"
+              placeholder="Masukkan password"
+              required
+            /><button type="submit" class="auth-btn">Login</button>
+          </form>
+          <p id="loginMessage" class="form-message"></p>
+          <div class="auth-footer-text">
+            Belum punya akun?
+            <a href="register.html" class="text-link link-animate"
+              >Registrasi</a
+            >
+          </div>
+        </div>
+      </main>
+    </div>
+    <script src="../js/dashboard.js"></script>
+    <script src="../js/auth.js"></script>
+  </body>
+</html>

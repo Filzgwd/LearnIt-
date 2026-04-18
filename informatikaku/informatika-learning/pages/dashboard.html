@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - InformatikaKu</title>
+    <link rel="stylesheet" href="../css/dashboard.css" />
+  </head>
+  <body>
+    <div class="page-transition" id="pageTransition"></div>
+    <div class="dashboard-container">
+      <aside class="sidebar">
+        <div class="sidebar-top">
+          <h2 class="logo">InformatikaKu</h2>
+          <p class="logo-subtitle">Learning Platform</p>
+        </div>
+        <nav class="menu">
+          <a href="dashboard.html" class="menu-item active link-animate"
+            >Dashboard</a
+          ><a href="materi.html" class="menu-item link-animate">Materi</a
+          ><a href="nilai.html" class="menu-item link-animate">Nilai</a>
+        </nav>
+        <a href="#" id="logoutButton" class="logout-btn">Logout</a>
+      </aside>
+      <main class="main-content">
+        <header class="topbar">
+          <div>
+            <h1>Dashboard</h1>
+            <p>Selamat datang di website belajar informatika.</p>
+          </div>
+        </header>
+        <section class="hero-section fade-up">
+          <div class="hero-text">
+            <h2>Halo, <span id="userDisplayName">Pengguna</span> 👋</h2>
+            <p>
+              Belajarlah secara bertahap. Pilih materi, pahami isi pembelajaran,
+              lalu kerjakan quiz di akhir materi untuk menguji pemahamanmu.
+            </p>
+            <div class="hero-actions">
+              <a href="materi.html" class="hero-btn link-animate"
+                >Mulai Belajar</a
+              ><a href="nilai.html" class="hero-btn secondary link-animate"
+                >Lihat Nilai</a
+              >
+            </div>
+          </div>
+        </section>
+        <section class="cards-section">
+          <div class="cards">
+            <a href="materi.html" class="card link-animate fade-up delay-1"
+              ><div class="icon-circle">📘</div>
+              <h3>Materi</h3>
+              <p>
+                Pelajari materi informatika yang tersusun per topik dan lebih
+                lengkap.
+              </p></a
+            ><a href="nilai.html" class="card link-animate fade-up delay-2"
+              ><div class="icon-circle">📊</div>
+              <h3>Nilai</h3>
+              <p>
+                Lihat nilai quiz dari setiap materi yang sudah kamu kerjakan.
+              </p></a
+            >
+            <div class="card fade-up delay-3">
+              <div class="icon-circle">🎯</div>
+              <h3>Alur Belajar</h3>
+              <p>
+                Baca materi terlebih dahulu, tonton video, lalu lanjutkan ke
+                quiz di akhir materi.
+              </p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="../js/dashboard.js"></script>
+    <script src="../js/session.js"></script>
+  </body>
+</html>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nilai - InformatikaKu</title>
+    <link rel="stylesheet" href="../css/content.css" />
+  </head>
+  <body>
+    <div class="page-transition" id="pageTransition"></div>
+    <div class="dashboard-container">
+      <aside class="sidebar">
+        <div class="sidebar-top">
+          <h2 class="logo">InformatikaKu</h2>
+          <p class="logo-subtitle">Learning Platform</p>
+        </div>
+        <nav class="menu">
+          <a href="dashboard.html" class="menu-item link-animate">Dashboard</a
+          ><a href="materi.html" class="menu-item link-animate">Materi</a
+          ><a href="nilai.html" class="menu-item active link-animate">Nilai</a>
+        </nav>
+        <a href="#" id="logoutButton" class="logout-btn">Logout</a>
+      </aside>
+      <main class="main-content">
+        <header class="topbar">
+          <h1>Nilai Belajar</h1>
+          <p>Lihat hasil quiz dari setiap materi yang sudah kamu kerjakan.</p>
+        </header>
+        <section class="content-grid">
+          <article class="content-card fade-up delay-1">
+            <span class="badge">User</span>
+            <h3 id="nilaiUserName">Nama User</h3>
+            <p>Akun yang sedang aktif pada website pembelajaran informatika.</p>
+          </article>
+          <article class="content-card fade-up delay-1">
+            <span class="badge">Pengenalan Informatika</span>
+            <h3 id="nilaiPengenalan">Belum dikerjakan</h3>
+            <p>Nilai quiz untuk materi pengenalan informatika.</p>
+            <p id="statusPengenalan"></p>
+          </article>
+          <article class="content-card fade-up delay-2">
+            <span class="badge">Algoritma</span>
+            <h3 id="nilaiAlgoritma">Belum dikerjakan</h3>
+            <p>Nilai quiz untuk materi algoritma.</p>
+            <p id="statusAlgoritma"></p>
+          </article>
+          <article class="content-card fade-up delay-3">
+            <span class="badge">HTML Dasar</span>
+            <h3 id="nilaiHtml">Belum dikerjakan</h3>
+            <p>Nilai quiz untuk materi HTML dasar.</p>
+            <p id="statusHtml"></p>
+          </article>
+          <article class="content-card fade-up delay-1">
+            <span class="badge">CSS Dasar</span>
+            <h3 id="nilaiCss">Belum dikerjakan</h3>
+            <p>Nilai quiz untuk materi CSS dasar.</p>
+            <p id="statusCss"></p>
+          </article>
+          <article class="content-card fade-up delay-2">
+            <span class="badge">JavaScript Dasar</span>
+            <h3 id="nilaiJavascript">Belum dikerjakan</h3>
+            <p>Nilai quiz untuk materi JavaScript dasar.</p>
+            <p id="statusJavascript"></p>
+          </article>
+          <article class="content-card fade-up delay-3">
+            <span class="badge">Basis Data</span>
+            <h3 id="nilaiBasisData">Belum dikerjakan</h3>
+            <p>Nilai quiz untuk materi basis data.</p>
+            <p id="statusBasisData"></p>
+          </article>
+        </section>
+      </main>
+    </div>
+    <script src="../js/dashboard.js"></script>
+    <script src="../js/session.js"></script>
+    <script src="../js/nilai.js"></script>
+  </body>
+</html>

@@ -1,0 +1,242 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif
+}
+
+body {
+    background: linear-gradient(135deg, #eef4ff, #f8fbff);
+    color: #1f2937;
+    overflow-x: hidden
+}
+
+.auth-layout {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1.1fr
+}
+
+.auth-side {
+    background: linear-gradient(180deg, #0f172a, #1e3a8a);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    animation: slideInLeft .8s ease
+}
+
+.brand-box {
+    max-width: 420px
+}
+
+.brand-box h1 {
+    font-size: 44px;
+    margin-bottom: 16px
+}
+
+.brand-box p {
+    font-size: 17px;
+    color: #dbeafe;
+    line-height: 1.8;
+    margin-bottom: 24px
+}
+
+.side-link {
+    display: inline-block;
+    text-decoration: none;
+    background: white;
+    color: #1d4ed8;
+    padding: 12px 18px;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: all .3s ease
+}
+
+.side-link:hover {
+    transform: translateY(-3px)
+}
+
+.auth-main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    animation: fadeIn 1s ease
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 460px;
+    background: white;
+    border-radius: 24px;
+    padding: 34px;
+    box-shadow: 0 14px 34px rgba(15, 23, 42, .1)
+}
+
+.auth-card h2 {
+    font-size: 32px;
+    color: #0f172a;
+    margin-bottom: 8px
+}
+
+.auth-card p {
+    color: #64748b;
+    margin-bottom: 20px
+}
+
+form label {
+    display: block;
+    margin-bottom: 8px;
+    margin-top: 14px;
+    font-weight: 600;
+    color: #334155
+}
+
+form input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 14px;
+    outline: none;
+    transition: all .3s ease
+}
+
+form input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, .12)
+}
+
+.auth-btn {
+    width: 100%;
+    margin-top: 22px;
+    padding: 14px;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all .3s ease
+}
+
+.auth-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px rgba(37, 99, 235, .25)
+}
+
+.auth-footer-text {
+    margin-top: 18px;
+    color: #64748b;
+    text-align: center
+}
+
+.text-link {
+    color: #1d4ed8;
+    text-decoration: none;
+    font-weight: 700
+}
+
+.form-message {
+    margin-top: 16px;
+    font-weight: 600;
+    text-align: center
+}
+
+.success {
+    color: #16a34a
+}
+
+.error {
+    color: #dc2626
+}
+
+.fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeUp .8s ease forwards
+}
+
+.page-transition {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    z-index: 9999;
+    transform: scaleY(0);
+    transform-origin: bottom;
+    pointer-events: none
+}
+
+.page-transition.active {
+    animation: pageCover .7s ease forwards
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0
+    }
+
+    to {
+        opacity: 1
+    }
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0)
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        transform: translateX(-70px);
+        opacity: 0
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1
+    }
+}
+
+@keyframes pageCover {
+    0% {
+        transform: scaleY(0);
+        transform-origin: bottom
+    }
+
+    50% {
+        transform: scaleY(1);
+        transform-origin: bottom
+    }
+
+    51% {
+        transform-origin: top
+    }
+
+    100% {
+        transform: scaleY(0);
+        transform-origin: top
+    }
+}
+
+@media (max-width:900px) {
+    .auth-layout {
+        grid-template-columns: 1fr
+    }
+
+    .auth-side {
+        min-height: 260px
+    }
+
+    .brand-box h1 {
+        font-size: 34px
+    }
+
+    .auth-card {
+        padding: 26px
+    }
+}
